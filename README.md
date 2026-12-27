@@ -2,7 +2,7 @@
 
 ### Product Analyst
 
-**SQL · Python · Product Analytics · Статистика · Визуализация**
+**PostgreSQL, Clickhouse · Python · Product Analytics · Статистика · Визуализация: Power BI, Tableau · Airflow**
 
 Анализирую данные, исследую поведение пользователей и ищу ответы на бизнес- и продуктовые вопросы.
 
@@ -108,19 +108,19 @@ EDA и визуализация данных о заболеваемости.
 Cohort Analysis · Retention · RFM · LTV · ARPU · ARPPU · Churn · Сегментация · A/B Testing
 
 **SQL:**  
-PostgreSQL · CTE · JOIN · Window Functions · Subqueries
+PostgreSQL · ClickHouse · CTE · JOIN · Window Functions · Subqueries
 
 **Python:**  
-Pandas · NumPy · Matplotlib · Seaborn · Jupyter
+Pandas · NumPy · Matplotlib · Seaborn · Jupyter · Asyncio · Environs
 
 **ML:**  
 Основы Machine Learning · Recommendation Systems
 
 **Визуализация:**  
-Power BI · Excel · Python
+Tableau · Power BI · Excel · Python
 
-**Разработка:**  
-Git · Aiogram · Telegram Bot API
+**Разработка и ETL:**  
+ Apache Airflow · Git · Aiogram · Telegram Bot API
 
 ---
 
