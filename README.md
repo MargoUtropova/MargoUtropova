@@ -1,6 +1,6 @@
 # Марго Утропова
 
-### Product Analyst
+### Data & HR Operations Analyst
 
 **PostgreSQL, Clickhouse · Python · Product Analytics · Статистика · Визуализация: Power BI, Tableau · Airflow**
 
