@@ -4,9 +4,7 @@
 
 **PostgreSQL, Clickhouse · Python · Product Analytics · Статистика · Визуализация: Power BI, Tableau · Airflow**
 
-Анализирую данные, исследую поведение пользователей и ищу ответы на бизнес- и продуктовые вопросы.
-
-Мой предыдущий опыт в HR научил меня работать с запросами заказчиков, уточнять требования и находить практические решения. Сейчас применяю этот подход к аналитике и работе с данными.
+Аналитик данных с бэкграундом в HR-операциях и администрировании (5+ лет, штат 1500+ сотрудников). Оптимизирую процессы работы с данными, проектирую ETL-пайплайны, считаю метрики и собираю дашборды в BI.
 
 ---
 
@@ -36,21 +34,6 @@
 
 ---
 
-### 📉 Telecom Churn Analysis
-**Python · Pandas · Статистика · Сегментация**
-
-Исследование факторов, связанных с оттоком клиентов телеком-компании.
-
-- EDA и анализ поведения клиентов
-- сегментация
-- исследование churn
-- проверка гипотез
-- формулирование рекомендаций
-
-**[Папка проекта](https://github.com/MargoUtropova/product_analitics_portfolio/tree/master/telecom)**
-
----
-
 ### 🤖 Credit Card Reminder Bot
 **Python · Aiogram · Telegram API · FSM**
 
@@ -69,52 +52,31 @@ Telegram-бот, разработанный по техническому зад
 
 ---
 
-### 🤖 Netflix Recommendation System
-**Python · Pandas · ML · Recommendation Systems**
+### 📉 Telecom Churn Analysis
+**Python · Pandas · Статистика · Сегментация**
 
-Мой первый проект в направлении **Machine Learning**.
+Исследование факторов, связанных с оттоком клиентов телеком-компании.
 
-Построение системы рекомендаций фильмов на основе содержания и сходства объектов.
+- EDA и анализ поведения клиентов
+- сегментация
+- исследование churn
+- проверка гипотез
+- формулирование рекомендаций
 
-- подготовка и обработка данных
-- работа с текстовыми признаками
-- построение признакового пространства
-- расчёт сходства объектов
-- формирование рекомендаций
-- знакомство с подходами Machine Learning
-
-Проект показывает мои первые шаги от классического анализа данных к **ML-задачам**.
-
-**[Папка проекта](https://github.com/MargoUtropova/product_analitics_portfolio/tree/master/RecSys_Netflix)**
-
----
-
-## Другие проекты
-
-**[Hantavirus Data Analysis](https://github.com/MargoUtropova/product_analitics_portfolio/tree/master/Hantavirus)**  
-EDA и визуализация данных о заболеваемости.
-
-**SQL Practice**  
-Задачи на PostgreSQL: CTE, JOIN, оконные функции, подзапросы, агрегации.
-
-**Python Practice**  
-Практика Python и работа с различными задачами и библиотеками.
+**[Папка проекта](https://github.com/MargoUtropova/product_analitics_portfolio/tree/master/telecom)**
 
 ---
 
 ## Навыки
 
-**Продуктовая аналитика:**  
-Cohort Analysis · Retention · RFM · LTV · ARPU · ARPPU · Churn · Сегментация · A/B Testing
+**Аналитика:**  
+Cohort Analysis · Retention · RFM · LTV · ARPU · ARPPU · Churn · Сегментация 
 
 **SQL:**  
 PostgreSQL · ClickHouse · CTE · JOIN · Window Functions · Subqueries
 
 **Python:**  
 Pandas · NumPy · Matplotlib · Seaborn · Jupyter · Asyncio · Environs
-
-**ML:**  
-Основы Machine Learning · Recommendation Systems
 
 **Визуализация:**  
 Tableau · Power BI · Excel · Python
@@ -125,6 +87,6 @@ Tableau · Power BI · Excel · Python
 ---
 
 ## Контакты
- [**Telegram**](https://t.me/MargoUtro)
+ **Telegram:** [https://t.me/MargoUtro](https://t.me/MargoUtro)
  
  **Email:** utro.margo@gmail.com
