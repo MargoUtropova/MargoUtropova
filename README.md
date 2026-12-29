@@ -2,7 +2,7 @@
 
 ### Data & HR Operations Analyst
 
-**PostgreSQL, Clickhouse · Python · Product Analytics · Статистика · Визуализация: Power BI, Tableau · Airflow**
+**PostgreSQL, ClickHouse · Python · Product Analytics · Статистика · Визуализация: Power BI, Tableau · Airflow**
 
 Аналитик данных с бэкграундом в HR-операциях и администрировании (5+ лет, штат 1500+ сотрудников). Оптимизирую процессы работы с данными, проектирую ETL-пайплайны, считаю метрики и собираю дашборды в BI.
 
@@ -14,9 +14,9 @@
 
 * **Стек:** `Python` (`pandas`, `environs`), `Apache Airflow`, `ClickHouse` (`ReplacingMergeTree`, SQL), `Tableau Public`, `Git`
 * **Что сделано:**
-  * Реализован модульный DAG в **Apache Airflow** для автоматической очистки «грязных» логов ATS (нормализация каналов, приведение смешанных форматов дат) и загрузки в DWH.
-  * Спроектированы таблицы в **ClickHouse** с дедупликацией событий через `ReplacingMergeTree(updated_at)` и построена витрина воронки/SLA с помощью оконных функций и встроенных Data Quality проверок.
-  * Разработан интерактивный дашборд в **Tableau Public** с ключевыми метриками (`Time-to-Fill`, конверсии по этапам, доля просрочки SLA по отделам, анализ потерь по Парето).
+  * Реализовала модульный DAG в **Apache Airflow** для автоматической очистки «грязных» логов ATS (нормализация каналов, приведение смешанных форматов дат) и загрузки в DWH.
+  * Спроектировала таблицы в **ClickHouse** с дедупликацией событий через `ReplacingMergeTree(updated_at)` и построила витрину воронки/SLA с помощью оконных функций и встроенных Data Quality проверок.
+  * Разработала интерактивный дашборд в **Tableau Public** с ключевыми метриками (`Time-to-Fill`, конверсии по этапам, доля просрочки SLA по отделам, анализ потерь по Парето).
 * **Ссылки:** [Код и документация на GitHub](https://github.com/MargoUtropova/hr-recruitment-etl-analytics) | [Интерактивный дашборд в Tableau Public](https://public.tableau.com/app/profile/margo.utro/viz/HR-Analytics_project/SLA_1?publish=yes)
 
 
@@ -35,7 +35,7 @@
 **Python · Aiogram · Asyncio · environs · Telegram API · FSM**
 
 Telegram-бот, разработанный по техническому заданию заказчика.
-Бизнес-задача: автоматизации сбора данных и уведомлений пользователя о наступлении важных событий.
+Назначение бота: автоматизация сбора данных и уведомлений пользователя о наступлении важных событий.
 Реализовано:
 - Сбор и валидация данных: Реализовала пошаговые сценарии диалога на базе машины состояний (FSM) для структурированного ввода данных пользователем с проверкой корректности на каждом шаге и сохранением в общую таблицу.
 - Автоматический алертинг: настроила уведомления о приближении контрольных дат.
@@ -75,6 +75,6 @@ Tableau · Power BI · Excel · Python
 ---
 
 ## Контакты
- **Telegram:** [https://t.me/MargoUtro](https://t.me/MargoUtro)
+ **Telegram:** [@MargoUtro](https://t.me/MargoUtro)
  
  **Email:** utro.margo@gmail.com
